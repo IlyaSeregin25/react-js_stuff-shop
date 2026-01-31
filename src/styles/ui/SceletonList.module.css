@@ -1,0 +1,19 @@
+.sceleton {
+  display: inline-block;
+  position: relative;
+  width: 100%;
+  height: 535px;
+  background-color: #646464;
+  border-radius: 6px;
+  animation: pulse 2s infinite linear alternate;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    background-color: #646464;
+  }
+  50% {
+    background-color: #444444;
+  }
+}

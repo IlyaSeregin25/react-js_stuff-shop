@@ -1,0 +1,50 @@
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  margin: 0;
+  border: none;
+  padding: 9px 20px;
+  background-color: var(--bg);
+  color: var(--light);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  border-radius: var(--borderRadius);
+  transition: all var(--transitionDuration);
+  cursor: not-allowed;
+}
+.button.active {
+  cursor: pointer;
+  background-color: var(--dark-sea);
+}
+.button.active:focus,
+.button.active:hover {
+  background-color: var(--violet);
+}
+.button.active:active {
+  transform: scale(0.95);
+  transition: all var(--transitionDuration);
+}
+.button.disabled::after {
+  content: 'choose a size';
+  position: absolute;
+  top: -20px;
+  left: 10px;
+  width: 100%;
+  height: 30px;
+  background-color: rgba(255, 0, 0, 0.5);
+  border-radius: var(--borderRadius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 200ms ease-in;
+}
+.button.disabled:hover::after {
+  opacity: 1;
+  transition: opacity 200ms ease-in;
+}
